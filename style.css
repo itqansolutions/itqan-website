@@ -3052,7 +3052,7 @@ html[dir="ltr"] .lang-ar { display: none !important; }
 [dir="rtl"], [lang="ar"] {
   font-family: 'Cairo', 'Inter', system-ui, sans-serif;
 }
-[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] .brand-text {
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
   font-family: 'Cairo', sans-serif;
 }
 
@@ -4197,3 +4197,6 @@ html.intro-on::after { content: ""; position: fixed; inset: 0; background: #070b
 
 /* LTR phone numbers inside RTL pages */
 html[dir=rtl] a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;text-align:right;display:block}
+
+/* Brand wordmark stays in the English brand font on every language */
+.brand-text, [dir="rtl"] .brand-text { font-family: var(--font-heading); direction: ltr; unicode-bidi: isolate; }
